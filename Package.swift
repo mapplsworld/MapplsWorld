@@ -1,5 +1,5 @@
 // swift-tools-version: 5.9
-// Mappls World SDK for Apple platforms, 0.9.0.
+// Mappls World SDK for Apple platforms, 0.10.0.
 //
 // Add this package to your app and pick the products you use. Each product brings every framework it needs at run time,
 // so one product is enough; several are fine.
@@ -19,12 +19,12 @@ let package = Package(
     ],
     targets: [
         .target(name: "MapplsMapsRenderer", dependencies: [.product(name: "MapLibre", package: "maplibre-gl-native-distribution")], path: "Sources/MapplsMapsRenderer"),
-        .binaryTarget(name: "MapplsSDK", url: "https://developers.mappls.world/apple/0.9.0/MapplsSDK-0.9.0.xcframework.zip", checksum: "64ff162af3932a8421f3e428933a69c010da88d5ffe4440520aa2381b8b9fad3"),
-        .binaryTarget(name: "MapplsNavigation", url: "https://developers.mappls.world/apple/0.9.0/MapplsNavigation-0.9.0.xcframework.zip", checksum: "3529d352460814953c87a3df064dd12f9724596ddc2fee94fa9a15f8e0d6015e"),
-        .binaryTarget(name: "MapplsImmersive", url: "https://developers.mappls.world/apple/0.9.0/MapplsImmersive-0.9.0.xcframework.zip", checksum: "89cbbecf32cf8032ad7e639ca16e578032defc48ea1b6e1486ede3b02cec1529"),
-        .binaryTarget(name: "ImmersiveMath", url: "https://developers.mappls.world/apple/0.9.0/ImmersiveMath-0.9.0.xcframework.zip", checksum: "b6bdf0f45bc814adfe897066f4af515e4a460d96d933050eb584f5f9be02d44b"),
-        .binaryTarget(name: "ImmersiveCamera", url: "https://developers.mappls.world/apple/0.9.0/ImmersiveCamera-0.9.0.xcframework.zip", checksum: "d9383c0ddbb3809dc39b8ad8cac5748da7679a79300ffc1df06447776e83f5e0"),
-        .binaryTarget(name: "ImmersiveData", url: "https://developers.mappls.world/apple/0.9.0/ImmersiveData-0.9.0.xcframework.zip", checksum: "c31d85467a3a72ce283880d479acae03b68d03cbae8664c7fd824e81d0d626da"),
-        .binaryTarget(name: "MapplsMaps", url: "https://developers.mappls.world/apple/0.9.0/MapplsMaps-0.9.0.xcframework.zip", checksum: "267b5fded845dff73486f9a2c51407db963d67385012c4ab60cade1fb56036a8"),
+        .binaryTarget(name: "MapplsSDK", url: "https://developers.mappls.world/apple/0.10.0/MapplsSDK-0.10.0.xcframework.zip", checksum: "cb097a9de3e600df427e716d8ebfe2954fb50649e04c66bb2f5fd881606674e1"),
+        .binaryTarget(name: "MapplsNavigation", url: "https://developers.mappls.world/apple/0.10.0/MapplsNavigation-0.10.0.xcframework.zip", checksum: "c8842307d8072d5f181e50d41e67bcaf088009663d81aad3776825b0d7e70994"),
+        .binaryTarget(name: "MapplsImmersive", url: "https://developers.mappls.world/apple/0.10.0/MapplsImmersive-0.10.0.xcframework.zip", checksum: "b9fa578b1c8d2b840f7dd80885592487424c47dc332067972766dc673cd33918"),
+        .binaryTarget(name: "ImmersiveMath", url: "https://developers.mappls.world/apple/0.10.0/ImmersiveMath-0.10.0.xcframework.zip", checksum: "7ae6a45407fbf024beb1571b3d995efbb96f4460a6f18c2557d9365b64b17b2e"),
+        .binaryTarget(name: "ImmersiveCamera", url: "https://developers.mappls.world/apple/0.10.0/ImmersiveCamera-0.10.0.xcframework.zip", checksum: "8df15ae7bd29329522c4386bc9b72b1d6765eb0d816b5555fa18eeac268f6956"),
+        .binaryTarget(name: "ImmersiveData", url: "https://developers.mappls.world/apple/0.10.0/ImmersiveData-0.10.0.xcframework.zip", checksum: "5c1d4f707144b7acd9fd08d737602ba97bb8e30dde7644767f2fc4081340f530"),
+        .binaryTarget(name: "MapplsMaps", url: "https://developers.mappls.world/apple/0.10.0/MapplsMaps-0.10.0.xcframework.zip", checksum: "de2214d153266aec2132615b64f6665c7c7e731ddf1957e0685e3dc2d2f8cdd2"),
     ]
 )
